@@ -1,0 +1,14 @@
+[
+  {
+    "id": "chi",
+    "nome": "Chi siamo",
+    "enabled": true,
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Chi siamo</p><h2 class=\"gc-h2\">Il fisco delle partite IVA, spiegato bene.</h2><p class=\"gc-lead\">Commercialista nasce per chi lavora in proprio e non vuole perdere tempo tra moduli, scadenze e sigle. Mettiamo insieme consulenza fiscale e strumenti digitali per seguire apertura, fatture, tasse e contributi della tua attività.</p><p>Il nostro obiettivo è semplice: farti sapere sempre quanto devi pagare, quando e perché, senza dover diventare un esperto di fisco.</p></div></section></div>"
+  },
+  {
+    "id": "principi",
+    "nome": "Come lavoriamo",
+    "enabled": true,
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><h2 class=\"gc-h2\">Come lavoriamo</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><span class=\"n\">1</span><b>Chiarezza prima di tutto</b><p>Spieghiamo regimi, aliquote e contributi con esempi sui tuoi numeri, così decidi con la testa e non per sentito dire.</p></div><div class=\"gc-pl\"><span class=\"n\">2</span><b>Digitale, ma con le persone</b><p>Documenti e fatture online, risposte da una persona che conosce il tuo caso e non da un risponditore automatico.</p></div><div class=\"gc-pl\"><span class=\"n\">3</span><b>Occhio alle scadenze</b><p>Un calendario fiscale sempre aggiornato ti avvisa in anticipo di F24, acconti e dichiarazioni.</p></div></div></div></section></div>"
+  }
+]

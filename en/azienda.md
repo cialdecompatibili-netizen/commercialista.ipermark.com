@@ -1,0 +1,16 @@
+---
+layout: single
+title: "About us"
+description: "Commercialista: online tax advice for freelancers and sole proprietors. Taxes, invoices and the flat-rate regime explained simply, no accountant needed."
+author_profile: false
+classes: wide
+ref: azienda
+lang: en
+locale: en
+tr: tradotto
+tr_hash: 1rth5tc
+permalink: /en/about-us/
+---
+
+<style>/* azienda-fullw: pagina a tutta larghezza, senza titolo duplicato */.wide #page-title{display:none!important}</style>
+{% include render-blocks.html data="blocks_azienda" %}

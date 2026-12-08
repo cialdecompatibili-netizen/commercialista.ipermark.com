@@ -1,0 +1,14 @@
+[
+  {
+    "id": "chi",
+    "nome": "Chi siamo",
+    "enabled": true,
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">About us</p><h2 class=\"gc-h2\">Taxes for the self-employed, explained properly.</h2><p class=\"gc-lead\">Commercialista exists for people who work for themselves and do not want to lose time among forms, deadlines and acronyms. We combine tax advice and digital tools to follow your registration, invoices, taxes and contributions.</p><p>Our goal is simple: let you always know what you owe, when and why, without having to become a tax expert.</p></div></section></div>"
+  },
+  {
+    "id": "principi",
+    "nome": "Come lavoriamo",
+    "enabled": true,
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><h2 class=\"gc-h2\">How we work</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><span class=\"n\">1</span><b>Clarity first</b><p>We explain regimes, rates and contributions with examples on your own figures, so you decide with facts, not hearsay.</p></div><div class=\"gc-pl\"><span class=\"n\">2</span><b>Digital, but with people</b><p>Documents and invoices online, answers from a person who knows your case and not from an automated responder.</p></div><div class=\"gc-pl\"><span class=\"n\">3</span><b>Eyes on deadlines</b><p>An always-current tax calendar warns you ahead of F24 payments, advance payments and returns.</p></div></div></div></section></div>"
+  }
+]

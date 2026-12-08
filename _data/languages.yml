@@ -1,0 +1,12 @@
+it:
+  name: Italiano
+  description: "Consulenza fiscale online per freelance e partite IVA: apertura, regime forfettario, fatture, tasse e contributi spiegati in modo semplice."
+en:
+  name: English
+  description: "Online tax advice for freelancers and sole proprietors: VAT number, flat-rate regime, invoices, taxes and contributions explained simply."
+de:
+  name: Deutsch
+fr:
+  name: Français
+es:
+  name: Español
